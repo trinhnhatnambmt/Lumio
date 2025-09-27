@@ -1,6 +1,6 @@
 {
     "scripts": {
-        "minify": "terser lumio.js -o lumio.min.js && csso lumio.css -o lumio.min.css"
+        "minify": "terser src/lumio.js -o lumio.min.js && csso src/lumio.css -o lumio.min.css"
     },
     "dependencies": {
         "csso-cli": "^4.0.2",
